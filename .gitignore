@@ -1,0 +1,10 @@
+# 生成的数据文件
+output.csv
+page.html
+
+# Python
+__pycache__/
+*.pyc
+
+# 其他临时文件
+test1.js
